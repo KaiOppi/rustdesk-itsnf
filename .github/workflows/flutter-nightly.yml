@@ -1,9 +1,11 @@
 name: Flutter Nightly Build
 
 on:
-  schedule:
-    # schedule build every night
-    - cron: "0 0 * * *"
+  # Zeitplan deaktiviert am 20.12.2026: Lauf scheiterte seit Wochen beim Start
+  # (startup_failure; ruft die komplette Upstream-flutter-build.yml). Manueller
+  # Start via workflow_dispatch bleibt moeglich; Cron bei Bedarf wieder einkommentieren.
+  # schedule:
+  #   - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
